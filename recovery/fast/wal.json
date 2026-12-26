@@ -1,0 +1,1702 @@
+{
+  "files": {
+    "verifork.sb": "ebff569a5b85453cd64a396bd85e99b558ee653efb14b0d64cc7891a080b06d2",
+    "verifork.supervisor.json": "cd8866ebc38c9d860a0d4f91f73c87c328867b7d5556ba1dda8651d11c0b8e66",
+    "verifork.supervisor.lock": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "verifork.wal": "8562a7012ce7e984e72c6f40270468ce726cbd49bed56f40124cd7e137d7f10a"
+  },
+  "finished_utc": "2026-12-26T05:44:23.701478+00:00",
+  "receipts": [
+    "3087d11abe077f8c31f706cc0abd24564a04c353c5da759650776b0b1d820e5e",
+    "02dcbb6afae33c2ae1792f54902275b85c1eb40e21dcec99b95aa7a3af412956",
+    "cc43c648474a321f5cc3b4a4021dcf529466ef55f5b87dbd81b39195d55bec90"
+  ],
+  "rows": [
+    {
+      "complete_records": 0,
+      "continued": {
+        "attempts": 0,
+        "commits": 5,
+        "http": 200,
+        "lsn": 25,
+        "recoveries": 0,
+        "starts": 0,
+        "tick": 5
+      },
+      "cut": "boundary",
+      "extra_bytes": 0,
+      "fifth": "7118d37dc2dc7250d6d9f8702331fc84a9edbfd5b8b395be54cc6720df2d2b1f",
+      "final": {
+        "attempts": 0,
+        "commits": 5,
+        "http": 200,
+        "lsn": 25,
+        "recoveries": 0,
+        "starts": 0,
+        "tick": 5
+      },
+      "final_wal": "af88b4dd6928c3a96ea669d238335a4f076d60cb94ca2b83d054d4ebd0408949",
+      "fourth": "7df2a60ac411802e46e1e6e3a2d764e4ec3defcbeec0bcecf5dbc8c36b3c0b33",
+      "http": 200,
+      "observed_bytes": 1804,
+      "observed_wal": "efd1bd2c920e999f23ec18f88c39f400c9e729fb3f875f3bd32b235da5fdd72c",
+      "ready": {
+        "attempts": 1,
+        "commits": 4,
+        "http": 200,
+        "lsn": 20,
+        "recoveries": 1,
+        "starts": 1,
+        "tick": 4
+      },
+      "reopened": {
+        "attempts": 0,
+        "commits": 4,
+        "http": 200,
+        "lsn": 20,
+        "recoveries": 0,
+        "starts": 0,
+        "tick": 4
+      },
+      "replayed": 4,
+      "soft_limit": 1353,
+      "verified": 5,
+      "worker_exited": true
+    },
+    {
+      "complete_records": 0,
+      "continued": {
+        "attempts": 0,
+        "commits": 5,
+        "http": 200,
+        "lsn": 25,
+        "recoveries": 0,
+        "starts": 0,
+        "tick": 5
+      },
+      "cut": "header",
+      "extra_bytes": 1,
+      "fifth": "7118d37dc2dc7250d6d9f8702331fc84a9edbfd5b8b395be54cc6720df2d2b1f",
+      "final": {
+        "attempts": 0,
+        "commits": 5,
+        "http": 200,
+        "lsn": 25,
+        "recoveries": 0,
+        "starts": 0,
+        "tick": 5
+      },
+      "final_wal": "af88b4dd6928c3a96ea669d238335a4f076d60cb94ca2b83d054d4ebd0408949",
+      "fourth": "7df2a60ac411802e46e1e6e3a2d764e4ec3defcbeec0bcecf5dbc8c36b3c0b33",
+      "http": 503,
+      "observed_bytes": 1354,
+      "observed_wal": "2d828591fdc004c3c03ddd83bca6bb43f61a39c7ca2315f8f343c8406ec489ee",
+      "ready": {
+        "attempts": 0,
+        "commits": null,
+        "http": 503,
+        "lsn": null,
+        "recoveries": 0,
+        "starts": 0,
+        "tick": null
+      },
+      "recovery": {
+        "advanced": {
+          "attempts": 0,
+          "commits": 4,
+          "http": 200,
+          "lsn": 20,
+          "recoveries": 0,
+          "starts": 0,
+          "tick": 4
+        },
+        "blocked": {
+          "live": 200,
+          "state": 503,
+          "write": 503
+        },
+        "callers": 8,
+        "checkpoint": "2c3f15edab695c96e4e26928451a4e110cfc41a5006ad6ea9492d112f847d47b",
+        "pending": "wal-4",
+        "ready": {
+          "attempts": 0,
+          "commits": 3,
+          "http": 200,
+          "lsn": 15,
+          "recoveries": 0,
+          "starts": 0,
+          "tick": 3
+        },
+        "refused": [
+          "open",
+          "restore",
+          "backup"
+        ],
+        "suspect": {
+          "verifork.sb": "de2372e6b018bc4544170d62b784f0b2a112682391f22a77e5fa0bc08f422398",
+          "verifork.supervisor.json": "2112d05924ac8111485dce182195b16c5e4d7f08be6beb2b92494b60c678d6f5",
+          "verifork.supervisor.lock": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "verifork.wal": "2d828591fdc004c3c03ddd83bca6bb43f61a39c7ca2315f8f343c8406ec489ee"
+        },
+        "verified": 3
+      },
+      "reopened": {
+        "attempts": 0,
+        "commits": 4,
+        "http": 200,
+        "lsn": 20,
+        "recoveries": 0,
+        "starts": 0,
+        "tick": 4
+      },
+      "replayed": 4,
+      "soft_limit": 1354,
+      "verified": 5,
+      "worker_exited": true
+    },
+    {
+      "complete_records": 0,
+      "continued": {
+        "attempts": 0,
+        "commits": 5,
+        "http": 200,
+        "lsn": 25,
+        "recoveries": 0,
+        "starts": 0,
+        "tick": 5
+      },
+      "cut": "payload",
+      "extra_bytes": 48,
+      "fifth": "7118d37dc2dc7250d6d9f8702331fc84a9edbfd5b8b395be54cc6720df2d2b1f",
+      "final": {
+        "attempts": 0,
+        "commits": 5,
+        "http": 200,
+        "lsn": 25,
+        "recoveries": 0,
+        "starts": 0,
+        "tick": 5
+      },
+      "final_wal": "af88b4dd6928c3a96ea669d238335a4f076d60cb94ca2b83d054d4ebd0408949",
+      "fourth": "7df2a60ac411802e46e1e6e3a2d764e4ec3defcbeec0bcecf5dbc8c36b3c0b33",
+      "http": 503,
+      "observed_bytes": 1401,
+      "observed_wal": "8f3f805618755aefafe4dfb74166cbef3d86906a0823cc304b9a6e315d53ee6d",
+      "ready": {
+        "attempts": 0,
+        "commits": null,
+        "http": 503,
+        "lsn": null,
+        "recoveries": 0,
+        "starts": 0,
+        "tick": null
+      },
+      "recovery": {
+        "advanced": {
+          "attempts": 0,
+          "commits": 4,
+          "http": 200,
+          "lsn": 20,
+          "recoveries": 0,
+          "starts": 0,
+          "tick": 4
+        },
+        "blocked": {
+          "live": 200,
+          "state": 503,
+          "write": 503
+        },
+        "callers": 8,
+        "checkpoint": "2c3f15edab695c96e4e26928451a4e110cfc41a5006ad6ea9492d112f847d47b",
+        "pending": "wal-4",
+        "ready": {
+          "attempts": 0,
+          "commits": 3,
+          "http": 200,
+          "lsn": 15,
+          "recoveries": 0,
+          "starts": 0,
+          "tick": 3
+        },
+        "refused": [
+          "open",
+          "restore",
+          "backup"
+        ],
+        "suspect": {
+          "verifork.sb": "de2372e6b018bc4544170d62b784f0b2a112682391f22a77e5fa0bc08f422398",
+          "verifork.supervisor.json": "2112d05924ac8111485dce182195b16c5e4d7f08be6beb2b92494b60c678d6f5",
+          "verifork.supervisor.lock": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "verifork.wal": "8f3f805618755aefafe4dfb74166cbef3d86906a0823cc304b9a6e315d53ee6d"
+        },
+        "verified": 3
+      },
+      "reopened": {
+        "attempts": 0,
+        "commits": 4,
+        "http": 200,
+        "lsn": 20,
+        "recoveries": 0,
+        "starts": 0,
+        "tick": 4
+      },
+      "replayed": 4,
+      "soft_limit": 1401,
+      "verified": 5,
+      "worker_exited": true
+    },
+    {
+      "complete_records": 0,
+      "continued": {
+        "attempts": 0,
+        "commits": 5,
+        "http": 200,
+        "lsn": 25,
+        "recoveries": 0,
+        "starts": 0,
+        "tick": 5
+      },
+      "cut": "checksum",
+      "extra_bytes": 63,
+      "fifth": "7118d37dc2dc7250d6d9f8702331fc84a9edbfd5b8b395be54cc6720df2d2b1f",
+      "final": {
+        "attempts": 0,
+        "commits": 5,
+        "http": 200,
+        "lsn": 25,
+        "recoveries": 0,
+        "starts": 0,
+        "tick": 5
+      },
+      "final_wal": "af88b4dd6928c3a96ea669d238335a4f076d60cb94ca2b83d054d4ebd0408949",
+      "fourth": "7df2a60ac411802e46e1e6e3a2d764e4ec3defcbeec0bcecf5dbc8c36b3c0b33",
+      "http": 503,
+      "observed_bytes": 1416,
+      "observed_wal": "f3806e9fa3a829e35d744ab201828ccd55542df836b4dd13520b9e53be196d14",
+      "ready": {
+        "attempts": 0,
+        "commits": null,
+        "http": 503,
+        "lsn": null,
+        "recoveries": 0,
+        "starts": 0,
+        "tick": null
+      },
+      "recovery": {
+        "advanced": {
+          "attempts": 0,
+          "commits": 4,
+          "http": 200,
+          "lsn": 20,
+          "recoveries": 0,
+          "starts": 0,
+          "tick": 4
+        },
+        "blocked": {
+          "live": 200,
+          "state": 503,
+          "write": 503
+        },
+        "callers": 8,
+        "checkpoint": "2c3f15edab695c96e4e26928451a4e110cfc41a5006ad6ea9492d112f847d47b",
+        "pending": "wal-4",
+        "ready": {
+          "attempts": 0,
+          "commits": 3,
+          "http": 200,
+          "lsn": 15,
+          "recoveries": 0,
+          "starts": 0,
+          "tick": 3
+        },
+        "refused": [
+          "open",
+          "restore",
+          "backup"
+        ],
+        "suspect": {
+          "verifork.sb": "de2372e6b018bc4544170d62b784f0b2a112682391f22a77e5fa0bc08f422398",
+          "verifork.supervisor.json": "2112d05924ac8111485dce182195b16c5e4d7f08be6beb2b92494b60c678d6f5",
+          "verifork.supervisor.lock": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "verifork.wal": "f3806e9fa3a829e35d744ab201828ccd55542df836b4dd13520b9e53be196d14"
+        },
+        "verified": 3
+      },
+      "reopened": {
+        "attempts": 0,
+        "commits": 4,
+        "http": 200,
+        "lsn": 20,
+        "recoveries": 0,
+        "starts": 0,
+        "tick": 4
+      },
+      "replayed": 4,
+      "soft_limit": 1416,
+      "verified": 5,
+      "worker_exited": true
+    },
+    {
+      "complete_records": 1,
+      "continued": {
+        "attempts": 0,
+        "commits": 5,
+        "http": 200,
+        "lsn": 26,
+        "recoveries": 0,
+        "starts": 0,
+        "tick": 5
+      },
+      "cut": "boundary",
+      "extra_bytes": 64,
+      "fifth": "8e98fed0bf931c8b635caa67fac7e6eeb809cbcfe36f556af3f0bd7e6172222b",
+      "final": {
+        "attempts": 0,
+        "commits": 5,
+        "http": 200,
+        "lsn": 26,
+        "recoveries": 0,
+        "starts": 0,
+        "tick": 5
+      },
+      "final_wal": "bad40b9eea560a1cfbd632a902e046d32b6528c003eefd9e2df9ac6c307360d1",
+      "fourth": "874db744bb2ba56227013b30e0201db87001a643e9ac6d7c4980a98effce3e26",
+      "http": 200,
+      "observed_bytes": 1868,
+      "observed_wal": "7cef2c62c832c7ddc115b9de649262b19f3432c3d0ac15ab7f40ba76810cd3af",
+      "ready": {
+        "attempts": 1,
+        "commits": 4,
+        "http": 200,
+        "lsn": 21,
+        "recoveries": 1,
+        "starts": 1,
+        "tick": 4
+      },
+      "reopened": {
+        "attempts": 0,
+        "commits": 4,
+        "http": 200,
+        "lsn": 21,
+        "recoveries": 0,
+        "starts": 0,
+        "tick": 4
+      },
+      "replayed": 4,
+      "soft_limit": 1417,
+      "verified": 5,
+      "worker_exited": true
+    },
+    {
+      "complete_records": 1,
+      "continued": {
+        "attempts": 0,
+        "commits": 5,
+        "http": 200,
+        "lsn": 25,
+        "recoveries": 0,
+        "starts": 0,
+        "tick": 5
+      },
+      "cut": "header",
+      "extra_bytes": 65,
+      "fifth": "7118d37dc2dc7250d6d9f8702331fc84a9edbfd5b8b395be54cc6720df2d2b1f",
+      "final": {
+        "attempts": 0,
+        "commits": 5,
+        "http": 200,
+        "lsn": 25,
+        "recoveries": 0,
+        "starts": 0,
+        "tick": 5
+      },
+      "final_wal": "af88b4dd6928c3a96ea669d238335a4f076d60cb94ca2b83d054d4ebd0408949",
+      "fourth": "7df2a60ac411802e46e1e6e3a2d764e4ec3defcbeec0bcecf5dbc8c36b3c0b33",
+      "http": 503,
+      "observed_bytes": 1418,
+      "observed_wal": "384344dc6ce6e2cef1be1316452e7f96c2d97fd7652154d343ec7c8701311c76",
+      "ready": {
+        "attempts": 0,
+        "commits": null,
+        "http": 503,
+        "lsn": null,
+        "recoveries": 0,
+        "starts": 0,
+        "tick": null
+      },
+      "recovery": {
+        "advanced": {
+          "attempts": 0,
+          "commits": 4,
+          "http": 200,
+          "lsn": 20,
+          "recoveries": 0,
+          "starts": 0,
+          "tick": 4
+        },
+        "blocked": {
+          "live": 200,
+          "state": 503,
+          "write": 503
+        },
+        "callers": 8,
+        "checkpoint": "2c3f15edab695c96e4e26928451a4e110cfc41a5006ad6ea9492d112f847d47b",
+        "pending": "wal-4",
+        "ready": {
+          "attempts": 0,
+          "commits": 3,
+          "http": 200,
+          "lsn": 15,
+          "recoveries": 0,
+          "starts": 0,
+          "tick": 3
+        },
+        "refused": [
+          "open",
+          "restore",
+          "backup"
+        ],
+        "suspect": {
+          "verifork.sb": "de2372e6b018bc4544170d62b784f0b2a112682391f22a77e5fa0bc08f422398",
+          "verifork.supervisor.json": "2112d05924ac8111485dce182195b16c5e4d7f08be6beb2b92494b60c678d6f5",
+          "verifork.supervisor.lock": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "verifork.wal": "384344dc6ce6e2cef1be1316452e7f96c2d97fd7652154d343ec7c8701311c76"
+        },
+        "verified": 3
+      },
+      "reopened": {
+        "attempts": 0,
+        "commits": 4,
+        "http": 200,
+        "lsn": 20,
+        "recoveries": 0,
+        "starts": 0,
+        "tick": 4
+      },
+      "replayed": 4,
+      "soft_limit": 1418,
+      "verified": 5,
+      "worker_exited": true
+    },
+    {
+      "complete_records": 1,
+      "continued": {
+        "attempts": 0,
+        "commits": 5,
+        "http": 200,
+        "lsn": 25,
+        "recoveries": 0,
+        "starts": 0,
+        "tick": 5
+      },
+      "cut": "payload",
+      "extra_bytes": 120,
+      "fifth": "7118d37dc2dc7250d6d9f8702331fc84a9edbfd5b8b395be54cc6720df2d2b1f",
+      "final": {
+        "attempts": 0,
+        "commits": 5,
+        "http": 200,
+        "lsn": 25,
+        "recoveries": 0,
+        "starts": 0,
+        "tick": 5
+      },
+      "final_wal": "af88b4dd6928c3a96ea669d238335a4f076d60cb94ca2b83d054d4ebd0408949",
+      "fourth": "7df2a60ac411802e46e1e6e3a2d764e4ec3defcbeec0bcecf5dbc8c36b3c0b33",
+      "http": 503,
+      "observed_bytes": 1473,
+      "observed_wal": "06cfb4887642baa7c4eb27ae52329b19c3f9cc3b0d54ca82e51325e695b6434d",
+      "ready": {
+        "attempts": 0,
+        "commits": null,
+        "http": 503,
+        "lsn": null,
+        "recoveries": 0,
+        "starts": 0,
+        "tick": null
+      },
+      "recovery": {
+        "advanced": {
+          "attempts": 0,
+          "commits": 4,
+          "http": 200,
+          "lsn": 20,
+          "recoveries": 0,
+          "starts": 0,
+          "tick": 4
+        },
+        "blocked": {
+          "live": 200,
+          "state": 503,
+          "write": 503
+        },
+        "callers": 8,
+        "checkpoint": "2c3f15edab695c96e4e26928451a4e110cfc41a5006ad6ea9492d112f847d47b",
+        "pending": "wal-4",
+        "ready": {
+          "attempts": 0,
+          "commits": 3,
+          "http": 200,
+          "lsn": 15,
+          "recoveries": 0,
+          "starts": 0,
+          "tick": 3
+        },
+        "refused": [
+          "open",
+          "restore",
+          "backup"
+        ],
+        "suspect": {
+          "verifork.sb": "de2372e6b018bc4544170d62b784f0b2a112682391f22a77e5fa0bc08f422398",
+          "verifork.supervisor.json": "2112d05924ac8111485dce182195b16c5e4d7f08be6beb2b92494b60c678d6f5",
+          "verifork.supervisor.lock": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "verifork.wal": "06cfb4887642baa7c4eb27ae52329b19c3f9cc3b0d54ca82e51325e695b6434d"
+        },
+        "verified": 3
+      },
+      "reopened": {
+        "attempts": 0,
+        "commits": 4,
+        "http": 200,
+        "lsn": 20,
+        "recoveries": 0,
+        "starts": 0,
+        "tick": 4
+      },
+      "replayed": 4,
+      "soft_limit": 1473,
+      "verified": 5,
+      "worker_exited": true
+    },
+    {
+      "complete_records": 1,
+      "continued": {
+        "attempts": 0,
+        "commits": 5,
+        "http": 200,
+        "lsn": 25,
+        "recoveries": 0,
+        "starts": 0,
+        "tick": 5
+      },
+      "cut": "checksum",
+      "extra_bytes": 144,
+      "fifth": "7118d37dc2dc7250d6d9f8702331fc84a9edbfd5b8b395be54cc6720df2d2b1f",
+      "final": {
+        "attempts": 0,
+        "commits": 5,
+        "http": 200,
+        "lsn": 25,
+        "recoveries": 0,
+        "starts": 0,
+        "tick": 5
+      },
+      "final_wal": "af88b4dd6928c3a96ea669d238335a4f076d60cb94ca2b83d054d4ebd0408949",
+      "fourth": "7df2a60ac411802e46e1e6e3a2d764e4ec3defcbeec0bcecf5dbc8c36b3c0b33",
+      "http": 503,
+      "observed_bytes": 1497,
+      "observed_wal": "6f83cc095f4edfafe8f1c379897f0e391c02440b1976beff880446fd31b1fc45",
+      "ready": {
+        "attempts": 0,
+        "commits": null,
+        "http": 503,
+        "lsn": null,
+        "recoveries": 0,
+        "starts": 0,
+        "tick": null
+      },
+      "recovery": {
+        "advanced": {
+          "attempts": 0,
+          "commits": 4,
+          "http": 200,
+          "lsn": 20,
+          "recoveries": 0,
+          "starts": 0,
+          "tick": 4
+        },
+        "blocked": {
+          "live": 200,
+          "state": 503,
+          "write": 503
+        },
+        "callers": 8,
+        "checkpoint": "2c3f15edab695c96e4e26928451a4e110cfc41a5006ad6ea9492d112f847d47b",
+        "pending": "wal-4",
+        "ready": {
+          "attempts": 0,
+          "commits": 3,
+          "http": 200,
+          "lsn": 15,
+          "recoveries": 0,
+          "starts": 0,
+          "tick": 3
+        },
+        "refused": [
+          "open",
+          "restore",
+          "backup"
+        ],
+        "suspect": {
+          "verifork.sb": "de2372e6b018bc4544170d62b784f0b2a112682391f22a77e5fa0bc08f422398",
+          "verifork.supervisor.json": "2112d05924ac8111485dce182195b16c5e4d7f08be6beb2b92494b60c678d6f5",
+          "verifork.supervisor.lock": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "verifork.wal": "6f83cc095f4edfafe8f1c379897f0e391c02440b1976beff880446fd31b1fc45"
+        },
+        "verified": 3
+      },
+      "reopened": {
+        "attempts": 0,
+        "commits": 4,
+        "http": 200,
+        "lsn": 20,
+        "recoveries": 0,
+        "starts": 0,
+        "tick": 4
+      },
+      "replayed": 4,
+      "soft_limit": 1497,
+      "verified": 5,
+      "worker_exited": true
+    },
+    {
+      "complete_records": 2,
+      "continued": {
+        "attempts": 0,
+        "commits": 5,
+        "http": 200,
+        "lsn": 27,
+        "recoveries": 0,
+        "starts": 0,
+        "tick": 5
+      },
+      "cut": "boundary",
+      "extra_bytes": 145,
+      "fifth": "8e98fed0bf931c8b635caa67fac7e6eeb809cbcfe36f556af3f0bd7e6172222b",
+      "final": {
+        "attempts": 0,
+        "commits": 5,
+        "http": 200,
+        "lsn": 27,
+        "recoveries": 0,
+        "starts": 0,
+        "tick": 5
+      },
+      "final_wal": "cce9461bf433fb54c926f4e82977bd29769d539595c90a5f42629025ecafb891",
+      "fourth": "874db744bb2ba56227013b30e0201db87001a643e9ac6d7c4980a98effce3e26",
+      "http": 200,
+      "observed_bytes": 1949,
+      "observed_wal": "12c6ce2a744942e544bb381e4d6efa293ce3b72847263d147640b5ac0a1e19d1",
+      "ready": {
+        "attempts": 1,
+        "commits": 4,
+        "http": 200,
+        "lsn": 22,
+        "recoveries": 1,
+        "starts": 1,
+        "tick": 4
+      },
+      "reopened": {
+        "attempts": 0,
+        "commits": 4,
+        "http": 200,
+        "lsn": 22,
+        "recoveries": 0,
+        "starts": 0,
+        "tick": 4
+      },
+      "replayed": 4,
+      "soft_limit": 1498,
+      "verified": 5,
+      "worker_exited": true
+    },
+    {
+      "complete_records": 2,
+      "continued": {
+        "attempts": 0,
+        "commits": 5,
+        "http": 200,
+        "lsn": 25,
+        "recoveries": 0,
+        "starts": 0,
+        "tick": 5
+      },
+      "cut": "header",
+      "extra_bytes": 146,
+      "fifth": "7118d37dc2dc7250d6d9f8702331fc84a9edbfd5b8b395be54cc6720df2d2b1f",
+      "final": {
+        "attempts": 0,
+        "commits": 5,
+        "http": 200,
+        "lsn": 25,
+        "recoveries": 0,
+        "starts": 0,
+        "tick": 5
+      },
+      "final_wal": "af88b4dd6928c3a96ea669d238335a4f076d60cb94ca2b83d054d4ebd0408949",
+      "fourth": "7df2a60ac411802e46e1e6e3a2d764e4ec3defcbeec0bcecf5dbc8c36b3c0b33",
+      "http": 503,
+      "observed_bytes": 1499,
+      "observed_wal": "d67e229019eca853a4fa0455a42e54e9993ef88ae42a4e6064791e6634596259",
+      "ready": {
+        "attempts": 0,
+        "commits": null,
+        "http": 503,
+        "lsn": null,
+        "recoveries": 0,
+        "starts": 0,
+        "tick": null
+      },
+      "recovery": {
+        "advanced": {
+          "attempts": 0,
+          "commits": 4,
+          "http": 200,
+          "lsn": 20,
+          "recoveries": 0,
+          "starts": 0,
+          "tick": 4
+        },
+        "blocked": {
+          "live": 200,
+          "state": 503,
+          "write": 503
+        },
+        "callers": 8,
+        "checkpoint": "2c3f15edab695c96e4e26928451a4e110cfc41a5006ad6ea9492d112f847d47b",
+        "pending": "wal-4",
+        "ready": {
+          "attempts": 0,
+          "commits": 3,
+          "http": 200,
+          "lsn": 15,
+          "recoveries": 0,
+          "starts": 0,
+          "tick": 3
+        },
+        "refused": [
+          "open",
+          "restore",
+          "backup"
+        ],
+        "suspect": {
+          "verifork.sb": "de2372e6b018bc4544170d62b784f0b2a112682391f22a77e5fa0bc08f422398",
+          "verifork.supervisor.json": "2112d05924ac8111485dce182195b16c5e4d7f08be6beb2b92494b60c678d6f5",
+          "verifork.supervisor.lock": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "verifork.wal": "d67e229019eca853a4fa0455a42e54e9993ef88ae42a4e6064791e6634596259"
+        },
+        "verified": 3
+      },
+      "reopened": {
+        "attempts": 0,
+        "commits": 4,
+        "http": 200,
+        "lsn": 20,
+        "recoveries": 0,
+        "starts": 0,
+        "tick": 4
+      },
+      "replayed": 4,
+      "soft_limit": 1499,
+      "verified": 5,
+      "worker_exited": true
+    },
+    {
+      "complete_records": 2,
+      "continued": {
+        "attempts": 0,
+        "commits": 5,
+        "http": 200,
+        "lsn": 25,
+        "recoveries": 0,
+        "starts": 0,
+        "tick": 5
+      },
+      "cut": "payload",
+      "extra_bytes": 219,
+      "fifth": "7118d37dc2dc7250d6d9f8702331fc84a9edbfd5b8b395be54cc6720df2d2b1f",
+      "final": {
+        "attempts": 0,
+        "commits": 5,
+        "http": 200,
+        "lsn": 25,
+        "recoveries": 0,
+        "starts": 0,
+        "tick": 5
+      },
+      "final_wal": "af88b4dd6928c3a96ea669d238335a4f076d60cb94ca2b83d054d4ebd0408949",
+      "fourth": "7df2a60ac411802e46e1e6e3a2d764e4ec3defcbeec0bcecf5dbc8c36b3c0b33",
+      "http": 503,
+      "observed_bytes": 1572,
+      "observed_wal": "7bd943c5898fea0e0ddc699011e33444422fb73a0688f5fcd569eb51e46f33bf",
+      "ready": {
+        "attempts": 0,
+        "commits": null,
+        "http": 503,
+        "lsn": null,
+        "recoveries": 0,
+        "starts": 0,
+        "tick": null
+      },
+      "recovery": {
+        "advanced": {
+          "attempts": 0,
+          "commits": 4,
+          "http": 200,
+          "lsn": 20,
+          "recoveries": 0,
+          "starts": 0,
+          "tick": 4
+        },
+        "blocked": {
+          "live": 200,
+          "state": 503,
+          "write": 503
+        },
+        "callers": 8,
+        "checkpoint": "2c3f15edab695c96e4e26928451a4e110cfc41a5006ad6ea9492d112f847d47b",
+        "pending": "wal-4",
+        "ready": {
+          "attempts": 0,
+          "commits": 3,
+          "http": 200,
+          "lsn": 15,
+          "recoveries": 0,
+          "starts": 0,
+          "tick": 3
+        },
+        "refused": [
+          "open",
+          "restore",
+          "backup"
+        ],
+        "suspect": {
+          "verifork.sb": "de2372e6b018bc4544170d62b784f0b2a112682391f22a77e5fa0bc08f422398",
+          "verifork.supervisor.json": "2112d05924ac8111485dce182195b16c5e4d7f08be6beb2b92494b60c678d6f5",
+          "verifork.supervisor.lock": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "verifork.wal": "7bd943c5898fea0e0ddc699011e33444422fb73a0688f5fcd569eb51e46f33bf"
+        },
+        "verified": 3
+      },
+      "reopened": {
+        "attempts": 0,
+        "commits": 4,
+        "http": 200,
+        "lsn": 20,
+        "recoveries": 0,
+        "starts": 0,
+        "tick": 4
+      },
+      "replayed": 4,
+      "soft_limit": 1572,
+      "verified": 5,
+      "worker_exited": true
+    },
+    {
+      "complete_records": 2,
+      "continued": {
+        "attempts": 0,
+        "commits": 5,
+        "http": 200,
+        "lsn": 25,
+        "recoveries": 0,
+        "starts": 0,
+        "tick": 5
+      },
+      "cut": "checksum",
+      "extra_bytes": 261,
+      "fifth": "7118d37dc2dc7250d6d9f8702331fc84a9edbfd5b8b395be54cc6720df2d2b1f",
+      "final": {
+        "attempts": 0,
+        "commits": 5,
+        "http": 200,
+        "lsn": 25,
+        "recoveries": 0,
+        "starts": 0,
+        "tick": 5
+      },
+      "final_wal": "af88b4dd6928c3a96ea669d238335a4f076d60cb94ca2b83d054d4ebd0408949",
+      "fourth": "7df2a60ac411802e46e1e6e3a2d764e4ec3defcbeec0bcecf5dbc8c36b3c0b33",
+      "http": 503,
+      "observed_bytes": 1614,
+      "observed_wal": "57ef7ae82d8098ce20b107e38c9b5e4aa65f8e54f3abdd0aaf4d47ea912b0fb2",
+      "ready": {
+        "attempts": 0,
+        "commits": null,
+        "http": 503,
+        "lsn": null,
+        "recoveries": 0,
+        "starts": 0,
+        "tick": null
+      },
+      "recovery": {
+        "advanced": {
+          "attempts": 0,
+          "commits": 4,
+          "http": 200,
+          "lsn": 20,
+          "recoveries": 0,
+          "starts": 0,
+          "tick": 4
+        },
+        "blocked": {
+          "live": 200,
+          "state": 503,
+          "write": 503
+        },
+        "callers": 8,
+        "checkpoint": "2c3f15edab695c96e4e26928451a4e110cfc41a5006ad6ea9492d112f847d47b",
+        "pending": "wal-4",
+        "ready": {
+          "attempts": 0,
+          "commits": 3,
+          "http": 200,
+          "lsn": 15,
+          "recoveries": 0,
+          "starts": 0,
+          "tick": 3
+        },
+        "refused": [
+          "open",
+          "restore",
+          "backup"
+        ],
+        "suspect": {
+          "verifork.sb": "de2372e6b018bc4544170d62b784f0b2a112682391f22a77e5fa0bc08f422398",
+          "verifork.supervisor.json": "2112d05924ac8111485dce182195b16c5e4d7f08be6beb2b92494b60c678d6f5",
+          "verifork.supervisor.lock": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "verifork.wal": "57ef7ae82d8098ce20b107e38c9b5e4aa65f8e54f3abdd0aaf4d47ea912b0fb2"
+        },
+        "verified": 3
+      },
+      "reopened": {
+        "attempts": 0,
+        "commits": 4,
+        "http": 200,
+        "lsn": 20,
+        "recoveries": 0,
+        "starts": 0,
+        "tick": 4
+      },
+      "replayed": 4,
+      "soft_limit": 1614,
+      "verified": 5,
+      "worker_exited": true
+    },
+    {
+      "complete_records": 3,
+      "continued": {
+        "attempts": 0,
+        "commits": 5,
+        "http": 200,
+        "lsn": 28,
+        "recoveries": 0,
+        "starts": 0,
+        "tick": 5
+      },
+      "cut": "boundary",
+      "extra_bytes": 262,
+      "fifth": "8e98fed0bf931c8b635caa67fac7e6eeb809cbcfe36f556af3f0bd7e6172222b",
+      "final": {
+        "attempts": 0,
+        "commits": 5,
+        "http": 200,
+        "lsn": 28,
+        "recoveries": 0,
+        "starts": 0,
+        "tick": 5
+      },
+      "final_wal": "0eecfcd85d32f10d9974ff01eee564f804567acd9f0d9a6d928c270c6f27f04e",
+      "fourth": "874db744bb2ba56227013b30e0201db87001a643e9ac6d7c4980a98effce3e26",
+      "http": 200,
+      "observed_bytes": 2066,
+      "observed_wal": "90737c965431562ece4406d8f7acdfaf65b5942871dd3a257ab0768e71b6361c",
+      "ready": {
+        "attempts": 1,
+        "commits": 4,
+        "http": 200,
+        "lsn": 23,
+        "recoveries": 1,
+        "starts": 1,
+        "tick": 4
+      },
+      "reopened": {
+        "attempts": 0,
+        "commits": 4,
+        "http": 200,
+        "lsn": 23,
+        "recoveries": 0,
+        "starts": 0,
+        "tick": 4
+      },
+      "replayed": 4,
+      "soft_limit": 1615,
+      "verified": 5,
+      "worker_exited": true
+    },
+    {
+      "complete_records": 3,
+      "continued": {
+        "attempts": 0,
+        "commits": 5,
+        "http": 200,
+        "lsn": 25,
+        "recoveries": 0,
+        "starts": 0,
+        "tick": 5
+      },
+      "cut": "header",
+      "extra_bytes": 263,
+      "fifth": "7118d37dc2dc7250d6d9f8702331fc84a9edbfd5b8b395be54cc6720df2d2b1f",
+      "final": {
+        "attempts": 0,
+        "commits": 5,
+        "http": 200,
+        "lsn": 25,
+        "recoveries": 0,
+        "starts": 0,
+        "tick": 5
+      },
+      "final_wal": "af88b4dd6928c3a96ea669d238335a4f076d60cb94ca2b83d054d4ebd0408949",
+      "fourth": "7df2a60ac411802e46e1e6e3a2d764e4ec3defcbeec0bcecf5dbc8c36b3c0b33",
+      "http": 503,
+      "observed_bytes": 1616,
+      "observed_wal": "4c3b23ba78e082943950204218884d1df6b849b4458c749cec495706b0e24496",
+      "ready": {
+        "attempts": 0,
+        "commits": null,
+        "http": 503,
+        "lsn": null,
+        "recoveries": 0,
+        "starts": 0,
+        "tick": null
+      },
+      "recovery": {
+        "advanced": {
+          "attempts": 0,
+          "commits": 4,
+          "http": 200,
+          "lsn": 20,
+          "recoveries": 0,
+          "starts": 0,
+          "tick": 4
+        },
+        "blocked": {
+          "live": 200,
+          "state": 503,
+          "write": 503
+        },
+        "callers": 8,
+        "checkpoint": "2c3f15edab695c96e4e26928451a4e110cfc41a5006ad6ea9492d112f847d47b",
+        "pending": "wal-4",
+        "ready": {
+          "attempts": 0,
+          "commits": 3,
+          "http": 200,
+          "lsn": 15,
+          "recoveries": 0,
+          "starts": 0,
+          "tick": 3
+        },
+        "refused": [
+          "open",
+          "restore",
+          "backup"
+        ],
+        "suspect": {
+          "verifork.sb": "de2372e6b018bc4544170d62b784f0b2a112682391f22a77e5fa0bc08f422398",
+          "verifork.supervisor.json": "2112d05924ac8111485dce182195b16c5e4d7f08be6beb2b92494b60c678d6f5",
+          "verifork.supervisor.lock": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "verifork.wal": "4c3b23ba78e082943950204218884d1df6b849b4458c749cec495706b0e24496"
+        },
+        "verified": 3
+      },
+      "reopened": {
+        "attempts": 0,
+        "commits": 4,
+        "http": 200,
+        "lsn": 20,
+        "recoveries": 0,
+        "starts": 0,
+        "tick": 4
+      },
+      "replayed": 4,
+      "soft_limit": 1616,
+      "verified": 5,
+      "worker_exited": true
+    },
+    {
+      "complete_records": 3,
+      "continued": {
+        "attempts": 0,
+        "commits": 5,
+        "http": 200,
+        "lsn": 25,
+        "recoveries": 0,
+        "starts": 0,
+        "tick": 5
+      },
+      "cut": "payload",
+      "extra_bytes": 344,
+      "fifth": "7118d37dc2dc7250d6d9f8702331fc84a9edbfd5b8b395be54cc6720df2d2b1f",
+      "final": {
+        "attempts": 0,
+        "commits": 5,
+        "http": 200,
+        "lsn": 25,
+        "recoveries": 0,
+        "starts": 0,
+        "tick": 5
+      },
+      "final_wal": "af88b4dd6928c3a96ea669d238335a4f076d60cb94ca2b83d054d4ebd0408949",
+      "fourth": "7df2a60ac411802e46e1e6e3a2d764e4ec3defcbeec0bcecf5dbc8c36b3c0b33",
+      "http": 503,
+      "observed_bytes": 1697,
+      "observed_wal": "6d65867b264c2f09b6bfeb0826ce56242fc0873f35ab9eb88fae20612f91bb79",
+      "ready": {
+        "attempts": 0,
+        "commits": null,
+        "http": 503,
+        "lsn": null,
+        "recoveries": 0,
+        "starts": 0,
+        "tick": null
+      },
+      "recovery": {
+        "advanced": {
+          "attempts": 0,
+          "commits": 4,
+          "http": 200,
+          "lsn": 20,
+          "recoveries": 0,
+          "starts": 0,
+          "tick": 4
+        },
+        "blocked": {
+          "live": 200,
+          "state": 503,
+          "write": 503
+        },
+        "callers": 8,
+        "checkpoint": "2c3f15edab695c96e4e26928451a4e110cfc41a5006ad6ea9492d112f847d47b",
+        "pending": "wal-4",
+        "ready": {
+          "attempts": 0,
+          "commits": 3,
+          "http": 200,
+          "lsn": 15,
+          "recoveries": 0,
+          "starts": 0,
+          "tick": 3
+        },
+        "refused": [
+          "open",
+          "restore",
+          "backup"
+        ],
+        "suspect": {
+          "verifork.sb": "de2372e6b018bc4544170d62b784f0b2a112682391f22a77e5fa0bc08f422398",
+          "verifork.supervisor.json": "2112d05924ac8111485dce182195b16c5e4d7f08be6beb2b92494b60c678d6f5",
+          "verifork.supervisor.lock": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "verifork.wal": "6d65867b264c2f09b6bfeb0826ce56242fc0873f35ab9eb88fae20612f91bb79"
+        },
+        "verified": 3
+      },
+      "reopened": {
+        "attempts": 0,
+        "commits": 4,
+        "http": 200,
+        "lsn": 20,
+        "recoveries": 0,
+        "starts": 0,
+        "tick": 4
+      },
+      "replayed": 4,
+      "soft_limit": 1697,
+      "verified": 5,
+      "worker_exited": true
+    },
+    {
+      "complete_records": 3,
+      "continued": {
+        "attempts": 0,
+        "commits": 5,
+        "http": 200,
+        "lsn": 25,
+        "recoveries": 0,
+        "starts": 0,
+        "tick": 5
+      },
+      "cut": "checksum",
+      "extra_bytes": 394,
+      "fifth": "7118d37dc2dc7250d6d9f8702331fc84a9edbfd5b8b395be54cc6720df2d2b1f",
+      "final": {
+        "attempts": 0,
+        "commits": 5,
+        "http": 200,
+        "lsn": 25,
+        "recoveries": 0,
+        "starts": 0,
+        "tick": 5
+      },
+      "final_wal": "af88b4dd6928c3a96ea669d238335a4f076d60cb94ca2b83d054d4ebd0408949",
+      "fourth": "7df2a60ac411802e46e1e6e3a2d764e4ec3defcbeec0bcecf5dbc8c36b3c0b33",
+      "http": 503,
+      "observed_bytes": 1747,
+      "observed_wal": "426668d5eaed6a50ab7d45036dccf341a31d9eb96de377a5a595f05d19ebad51",
+      "ready": {
+        "attempts": 0,
+        "commits": null,
+        "http": 503,
+        "lsn": null,
+        "recoveries": 0,
+        "starts": 0,
+        "tick": null
+      },
+      "recovery": {
+        "advanced": {
+          "attempts": 0,
+          "commits": 4,
+          "http": 200,
+          "lsn": 20,
+          "recoveries": 0,
+          "starts": 0,
+          "tick": 4
+        },
+        "blocked": {
+          "live": 200,
+          "state": 503,
+          "write": 503
+        },
+        "callers": 8,
+        "checkpoint": "2c3f15edab695c96e4e26928451a4e110cfc41a5006ad6ea9492d112f847d47b",
+        "pending": "wal-4",
+        "ready": {
+          "attempts": 0,
+          "commits": 3,
+          "http": 200,
+          "lsn": 15,
+          "recoveries": 0,
+          "starts": 0,
+          "tick": 3
+        },
+        "refused": [
+          "open",
+          "restore",
+          "backup"
+        ],
+        "suspect": {
+          "verifork.sb": "de2372e6b018bc4544170d62b784f0b2a112682391f22a77e5fa0bc08f422398",
+          "verifork.supervisor.json": "2112d05924ac8111485dce182195b16c5e4d7f08be6beb2b92494b60c678d6f5",
+          "verifork.supervisor.lock": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "verifork.wal": "426668d5eaed6a50ab7d45036dccf341a31d9eb96de377a5a595f05d19ebad51"
+        },
+        "verified": 3
+      },
+      "reopened": {
+        "attempts": 0,
+        "commits": 4,
+        "http": 200,
+        "lsn": 20,
+        "recoveries": 0,
+        "starts": 0,
+        "tick": 4
+      },
+      "replayed": 4,
+      "soft_limit": 1747,
+      "verified": 5,
+      "worker_exited": true
+    },
+    {
+      "complete_records": 4,
+      "continued": {
+        "attempts": 0,
+        "commits": 5,
+        "http": 200,
+        "lsn": 29,
+        "recoveries": 0,
+        "starts": 0,
+        "tick": 5
+      },
+      "cut": "boundary",
+      "extra_bytes": 395,
+      "fifth": "8e98fed0bf931c8b635caa67fac7e6eeb809cbcfe36f556af3f0bd7e6172222b",
+      "final": {
+        "attempts": 0,
+        "commits": 5,
+        "http": 200,
+        "lsn": 29,
+        "recoveries": 0,
+        "starts": 0,
+        "tick": 5
+      },
+      "final_wal": "c67bc737e4c301a91f87b0a06f3fd537e4a714d3ed13df8bb1824b5a725f9e0c",
+      "fourth": "874db744bb2ba56227013b30e0201db87001a643e9ac6d7c4980a98effce3e26",
+      "http": 200,
+      "observed_bytes": 2199,
+      "observed_wal": "bf046ac397b37bebb6719b9b14ff9d54456d0ea932e3f0d44b373d033c8fc295",
+      "ready": {
+        "attempts": 1,
+        "commits": 4,
+        "http": 200,
+        "lsn": 24,
+        "recoveries": 1,
+        "starts": 1,
+        "tick": 4
+      },
+      "reopened": {
+        "attempts": 0,
+        "commits": 4,
+        "http": 200,
+        "lsn": 24,
+        "recoveries": 0,
+        "starts": 0,
+        "tick": 4
+      },
+      "replayed": 4,
+      "soft_limit": 1748,
+      "verified": 5,
+      "worker_exited": true
+    },
+    {
+      "complete_records": 4,
+      "continued": {
+        "attempts": 0,
+        "commits": 5,
+        "http": 200,
+        "lsn": 25,
+        "recoveries": 0,
+        "starts": 0,
+        "tick": 5
+      },
+      "cut": "header",
+      "extra_bytes": 396,
+      "fifth": "7118d37dc2dc7250d6d9f8702331fc84a9edbfd5b8b395be54cc6720df2d2b1f",
+      "final": {
+        "attempts": 0,
+        "commits": 5,
+        "http": 200,
+        "lsn": 25,
+        "recoveries": 0,
+        "starts": 0,
+        "tick": 5
+      },
+      "final_wal": "af88b4dd6928c3a96ea669d238335a4f076d60cb94ca2b83d054d4ebd0408949",
+      "fourth": "7df2a60ac411802e46e1e6e3a2d764e4ec3defcbeec0bcecf5dbc8c36b3c0b33",
+      "http": 503,
+      "observed_bytes": 1749,
+      "observed_wal": "904ac0fc98792ac6394898ec4ab65d1d1c3ead4ba0ac7a58662fd7e5bd065282",
+      "ready": {
+        "attempts": 0,
+        "commits": null,
+        "http": 503,
+        "lsn": null,
+        "recoveries": 0,
+        "starts": 0,
+        "tick": null
+      },
+      "recovery": {
+        "advanced": {
+          "attempts": 0,
+          "commits": 4,
+          "http": 200,
+          "lsn": 20,
+          "recoveries": 0,
+          "starts": 0,
+          "tick": 4
+        },
+        "blocked": {
+          "live": 200,
+          "state": 503,
+          "write": 503
+        },
+        "callers": 8,
+        "checkpoint": "2c3f15edab695c96e4e26928451a4e110cfc41a5006ad6ea9492d112f847d47b",
+        "pending": "wal-4",
+        "ready": {
+          "attempts": 0,
+          "commits": 3,
+          "http": 200,
+          "lsn": 15,
+          "recoveries": 0,
+          "starts": 0,
+          "tick": 3
+        },
+        "refused": [
+          "open",
+          "restore",
+          "backup"
+        ],
+        "suspect": {
+          "verifork.sb": "de2372e6b018bc4544170d62b784f0b2a112682391f22a77e5fa0bc08f422398",
+          "verifork.supervisor.json": "2112d05924ac8111485dce182195b16c5e4d7f08be6beb2b92494b60c678d6f5",
+          "verifork.supervisor.lock": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "verifork.wal": "904ac0fc98792ac6394898ec4ab65d1d1c3ead4ba0ac7a58662fd7e5bd065282"
+        },
+        "verified": 3
+      },
+      "reopened": {
+        "attempts": 0,
+        "commits": 4,
+        "http": 200,
+        "lsn": 20,
+        "recoveries": 0,
+        "starts": 0,
+        "tick": 4
+      },
+      "replayed": 4,
+      "soft_limit": 1749,
+      "verified": 5,
+      "worker_exited": true
+    },
+    {
+      "complete_records": 4,
+      "continued": {
+        "attempts": 0,
+        "commits": 5,
+        "http": 200,
+        "lsn": 25,
+        "recoveries": 0,
+        "starts": 0,
+        "tick": 5
+      },
+      "cut": "payload",
+      "extra_bytes": 439,
+      "fifth": "7118d37dc2dc7250d6d9f8702331fc84a9edbfd5b8b395be54cc6720df2d2b1f",
+      "final": {
+        "attempts": 0,
+        "commits": 5,
+        "http": 200,
+        "lsn": 25,
+        "recoveries": 0,
+        "starts": 0,
+        "tick": 5
+      },
+      "final_wal": "af88b4dd6928c3a96ea669d238335a4f076d60cb94ca2b83d054d4ebd0408949",
+      "fourth": "7df2a60ac411802e46e1e6e3a2d764e4ec3defcbeec0bcecf5dbc8c36b3c0b33",
+      "http": 503,
+      "observed_bytes": 1792,
+      "observed_wal": "9b419b8574191cab652af5cacf60678c85c9d3b2547cc02bfb8b7778774fa04d",
+      "ready": {
+        "attempts": 0,
+        "commits": null,
+        "http": 503,
+        "lsn": null,
+        "recoveries": 0,
+        "starts": 0,
+        "tick": null
+      },
+      "recovery": {
+        "advanced": {
+          "attempts": 0,
+          "commits": 4,
+          "http": 200,
+          "lsn": 20,
+          "recoveries": 0,
+          "starts": 0,
+          "tick": 4
+        },
+        "blocked": {
+          "live": 200,
+          "state": 503,
+          "write": 503
+        },
+        "callers": 8,
+        "checkpoint": "2c3f15edab695c96e4e26928451a4e110cfc41a5006ad6ea9492d112f847d47b",
+        "pending": "wal-4",
+        "ready": {
+          "attempts": 0,
+          "commits": 3,
+          "http": 200,
+          "lsn": 15,
+          "recoveries": 0,
+          "starts": 0,
+          "tick": 3
+        },
+        "refused": [
+          "open",
+          "restore",
+          "backup"
+        ],
+        "suspect": {
+          "verifork.sb": "de2372e6b018bc4544170d62b784f0b2a112682391f22a77e5fa0bc08f422398",
+          "verifork.supervisor.json": "2112d05924ac8111485dce182195b16c5e4d7f08be6beb2b92494b60c678d6f5",
+          "verifork.supervisor.lock": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "verifork.wal": "9b419b8574191cab652af5cacf60678c85c9d3b2547cc02bfb8b7778774fa04d"
+        },
+        "verified": 3
+      },
+      "reopened": {
+        "attempts": 0,
+        "commits": 4,
+        "http": 200,
+        "lsn": 20,
+        "recoveries": 0,
+        "starts": 0,
+        "tick": 4
+      },
+      "replayed": 4,
+      "soft_limit": 1792,
+      "verified": 5,
+      "worker_exited": true
+    },
+    {
+      "complete_records": 4,
+      "continued": {
+        "attempts": 0,
+        "commits": 5,
+        "http": 200,
+        "lsn": 25,
+        "recoveries": 0,
+        "starts": 0,
+        "tick": 5
+      },
+      "cut": "checksum",
+      "extra_bytes": 450,
+      "fifth": "7118d37dc2dc7250d6d9f8702331fc84a9edbfd5b8b395be54cc6720df2d2b1f",
+      "final": {
+        "attempts": 0,
+        "commits": 5,
+        "http": 200,
+        "lsn": 25,
+        "recoveries": 0,
+        "starts": 0,
+        "tick": 5
+      },
+      "final_wal": "af88b4dd6928c3a96ea669d238335a4f076d60cb94ca2b83d054d4ebd0408949",
+      "fourth": "7df2a60ac411802e46e1e6e3a2d764e4ec3defcbeec0bcecf5dbc8c36b3c0b33",
+      "http": 503,
+      "observed_bytes": 1803,
+      "observed_wal": "b244f12dd5ef9ce06c5d2e238de15e538293808010499cc1ad568290a1603b8d",
+      "ready": {
+        "attempts": 0,
+        "commits": null,
+        "http": 503,
+        "lsn": null,
+        "recoveries": 0,
+        "starts": 0,
+        "tick": null
+      },
+      "recovery": {
+        "advanced": {
+          "attempts": 0,
+          "commits": 4,
+          "http": 200,
+          "lsn": 20,
+          "recoveries": 0,
+          "starts": 0,
+          "tick": 4
+        },
+        "blocked": {
+          "live": 200,
+          "state": 503,
+          "write": 503
+        },
+        "callers": 8,
+        "checkpoint": "2c3f15edab695c96e4e26928451a4e110cfc41a5006ad6ea9492d112f847d47b",
+        "pending": "wal-4",
+        "ready": {
+          "attempts": 0,
+          "commits": 3,
+          "http": 200,
+          "lsn": 15,
+          "recoveries": 0,
+          "starts": 0,
+          "tick": 3
+        },
+        "refused": [
+          "open",
+          "restore",
+          "backup"
+        ],
+        "suspect": {
+          "verifork.sb": "de2372e6b018bc4544170d62b784f0b2a112682391f22a77e5fa0bc08f422398",
+          "verifork.supervisor.json": "2112d05924ac8111485dce182195b16c5e4d7f08be6beb2b92494b60c678d6f5",
+          "verifork.supervisor.lock": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "verifork.wal": "b244f12dd5ef9ce06c5d2e238de15e538293808010499cc1ad568290a1603b8d"
+        },
+        "verified": 3
+      },
+      "reopened": {
+        "attempts": 0,
+        "commits": 4,
+        "http": 200,
+        "lsn": 20,
+        "recoveries": 0,
+        "starts": 0,
+        "tick": 4
+      },
+      "replayed": 4,
+      "soft_limit": 1803,
+      "verified": 5,
+      "worker_exited": true
+    },
+    {
+      "complete_records": 5,
+      "continued": {
+        "attempts": 0,
+        "commits": 5,
+        "http": 200,
+        "lsn": 25,
+        "recoveries": 0,
+        "starts": 0,
+        "tick": 5
+      },
+      "cut": "complete",
+      "extra_bytes": 451,
+      "fifth": "7118d37dc2dc7250d6d9f8702331fc84a9edbfd5b8b395be54cc6720df2d2b1f",
+      "final": {
+        "attempts": 0,
+        "commits": 5,
+        "http": 200,
+        "lsn": 25,
+        "recoveries": 0,
+        "starts": 0,
+        "tick": 5
+      },
+      "final_wal": "af88b4dd6928c3a96ea669d238335a4f076d60cb94ca2b83d054d4ebd0408949",
+      "fourth": "7df2a60ac411802e46e1e6e3a2d764e4ec3defcbeec0bcecf5dbc8c36b3c0b33",
+      "http": 200,
+      "observed_bytes": 1804,
+      "observed_wal": "efd1bd2c920e999f23ec18f88c39f400c9e729fb3f875f3bd32b235da5fdd72c",
+      "ready": {
+        "attempts": 0,
+        "commits": 4,
+        "http": 200,
+        "lsn": 20,
+        "recoveries": 0,
+        "starts": 0,
+        "tick": 4
+      },
+      "reopened": {
+        "attempts": 0,
+        "commits": 4,
+        "http": 200,
+        "lsn": 20,
+        "recoveries": 0,
+        "starts": 0,
+        "tick": 4
+      },
+      "replayed": 4,
+      "soft_limit": 1804,
+      "verified": 5,
+      "worker_exited": false
+    }
+  ],
+  "selected": "2c3f15edab695c96e4e26928451a4e110cfc41a5006ad6ea9492d112f847d47b",
+  "source": {
+    "evidence/inputs.json": "4bdb69c6712322ef3f8918f5b94b283a2b60c7dde96a0e5d7a3a904cff73ecf6",
+    "loopback.py": "88a6f7eda02a6c93d73819c569cec296ef21951ed6228fde5202c03df7f3d6c2",
+    "wal_drill.py": "7f81fb06fe76eade022c5680fc46d1a02a87837a3b81fc10d00756c5d6e94d17"
+  },
+  "started_utc": "2026-12-26T05:43:54.582399+00:00",
+  "state_hash": "8015921132373419663",
+  "versions": {
+    "cxx": "g++ (Ubuntu 13.3.0-6ubuntu2~24.04.2) 13.3.0",
+    "filesystem": "ext4",
+    "go": "go version go1.22.2 linux/amd64",
+    "kernel": "6.6.87.2-microsoft-standard-WSL2",
+    "python": "3.12.3"
+  }
+}

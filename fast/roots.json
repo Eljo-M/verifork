@@ -1,0 +1,33 @@
+{
+  "candidate": {
+    "include/verifork/cow_hamt.hpp": "1dba9b77869ee1d289bc5d10fd3c7d89df8bea483a4944c296fed1d7faffbd8f",
+    "include/verifork/types.hpp": "bfef8f3d66fec4c4f75255b34ed6c1cddd6a30cabbdcc5e171d3603e3ad8f413",
+    "src/core/cow_hamt.cpp": "df6baa093ad843be881ddd7cac495b3ceb2a37c498a278556dd1fc8f10158ac5",
+    "test_roots.cpp": "26d73149fe7d1a546950bbe2c127e35013ba585581257701ff24cbdc07b7b9cb"
+  },
+  "compiler": "g++ (Ubuntu 13.3.0-6ubuntu2~24.04.2) 13.3.0",
+  "flags": [
+    "-std=c++20",
+    "-O2",
+    "-pthread",
+    "-Iinclude",
+    "test_roots.cpp",
+    "src/core/cow_hamt.cpp",
+    "-o",
+    "roots"
+  ],
+  "identical": true,
+  "original": {
+    "include/verifork/cow_hamt.hpp": "3fa64d2c40e20bf645381246030e57948c2543ec426d3fd81da3db55763a9d9c",
+    "include/verifork/types.hpp": "bfef8f3d66fec4c4f75255b34ed6c1cddd6a30cabbdcc5e171d3603e3ad8f413",
+    "src/core/cow_hamt.cpp": "a568f6c4279345a5307cef9dc60d655a0bf372101d99f9073d8b7e11a2a5c50c",
+    "test_roots.cpp": "26d73149fe7d1a546950bbe2c127e35013ba585581257701ff24cbdc07b7b9cb"
+  },
+  "passes_per_binary": 2,
+  "primed_edits": 256,
+  "readers": 8,
+  "retained": 1757,
+  "roots": 2013,
+  "runner_sha256": "e95f2a74df9981f955bc2957375d7623f34eb2bd3d7b2b6cc15eb96eb8681e3e",
+  "trace_sha256": "0b9d160cc19d88f886899e53b0567f230b72f24dd4682f6ed35136e2174e4f17"
+}

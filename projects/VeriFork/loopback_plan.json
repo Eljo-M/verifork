@@ -1,0 +1,18 @@
+{
+  "schema": 1,
+  "stores": 3,
+  "phases": 2,
+  "steps_per_phase": 48,
+  "contenders": 8,
+  "per_phase_post_limits_us": {"p95": 500000, "p99": 1000000, "max": 2000000},
+  "ready_max_us": 475000,
+  "cold_start_max_us": 3000000,
+  "resume_max_us": 1000000,
+  "acceptance": [
+    "For each named step every contender receives HTTP 200 with the same expected tenant, request ID, tick and branch bytes. No retry or omitted sample.",
+    "After every batch readiness is 200 with tick and committed count equal to the number of unique IDs and WAL sequence equal to five times that count. No unplanned restarts.",
+    "After each phase pause the verified child. Require 503 readiness without workflow counters, 503 for a new write and 200 liveness. Resume the same worker after exactly one probe timeout. All four store files must remain byte identical.",
+    "After each phase cold reopen the same directory. Require the prior WAL and decision bytes, exact replay of every saved receipt, correct counters and no file changes during replay.",
+    "Use nearest-rank percentiles for each phase separately for contested posts and cold replays. All latency limits are inclusive. Fail on any mismatch."
+  ]
+}

@@ -1,0 +1,5 @@
+* -text
+*.json linguist-generated=true
+*.log linguist-generated=true
+*.diff linguist-generated=true
+*.hex linguist-generated=true

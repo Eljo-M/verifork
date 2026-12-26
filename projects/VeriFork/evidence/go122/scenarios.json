@@ -1,0 +1,148 @@
+{
+  "build": {
+    "configuration": {
+      "current_files": {
+        "bad_tenant": [],
+        "busy_port": [],
+        "missing_token": [],
+        "missing_worker": [],
+        "open_empty": [],
+        "zero_budget": []
+      }
+    },
+    "pause": {
+      "blocked_steps": 12,
+      "health_while_stopped": 503,
+      "live_while_stopped": 200,
+      "no_restart_consumed": true,
+      "probe_timeout_ms": 350,
+      "probe_timeouts_total": 1,
+      "reason": "worker probe timeout",
+      "receipt_and_store_unchanged": true,
+      "repeated_readiness_checks": 12,
+      "resumed_same_pid": true,
+      "state_while_stopped": 503
+    },
+    "recovery": {
+      "automatic_attempts": 1,
+      "blocked_operation_http": 503,
+      "competing_calls": 24,
+      "continuation_commits": 1,
+      "daemon_sigkill": 1,
+      "exhausted_live_http": 200,
+      "exhausted_ready_http": 503,
+      "explicit_reopen_tick": 2,
+      "explicit_reopen_wal_lsn": 10,
+      "first_receipt_unchanged": true,
+      "refused_starts": [
+        "wrong_seed",
+        "wrong_tenant",
+        "second_writer"
+      ],
+      "reset_process_counters": true,
+      "verified_recoveries": 1,
+      "worker_sigkills": 2
+    },
+    "restore": {
+      "calls_after_restore": 16,
+      "copy": {
+        "extra_file_refused": true,
+        "nested_copy_refused": true,
+        "occupied_empty_refused": true,
+        "occupied_nonempty_preserved": true,
+        "published": 1,
+        "publishers": 2,
+        "refused": 1,
+        "source_unchanged": true,
+        "wrong_digest_no_copy": true
+      },
+      "digest_required": true,
+      "distinct_tenant_http": 401,
+      "extra_publications": 1,
+      "final_tick": 3,
+      "final_wal_lsn": 15,
+      "live_copy_refused": true,
+      "ordinary_older_open": true,
+      "restored_tick": 2,
+      "stable_prior_receipts": 2,
+      "stale_bytes_preserved": true,
+      "stale_digest_after_progress_refused": true,
+      "stale_restore_refused": true,
+      "wrong_seed_refused": true,
+      "wrong_tenant_refused": true
+    }
+  },
+  "instrumented": {
+    "configuration": {
+      "current_files": {
+        "bad_tenant": [],
+        "busy_port": [],
+        "missing_token": [],
+        "missing_worker": [],
+        "open_empty": [],
+        "zero_budget": []
+      }
+    },
+    "pause": {
+      "blocked_steps": 12,
+      "health_while_stopped": 503,
+      "live_while_stopped": 200,
+      "no_restart_consumed": true,
+      "probe_timeout_ms": 350,
+      "probe_timeouts_total": 1,
+      "reason": "worker probe timeout",
+      "receipt_and_store_unchanged": true,
+      "repeated_readiness_checks": 12,
+      "resumed_same_pid": true,
+      "state_while_stopped": 503
+    },
+    "recovery": {
+      "automatic_attempts": 1,
+      "blocked_operation_http": 503,
+      "competing_calls": 24,
+      "continuation_commits": 1,
+      "daemon_sigkill": 1,
+      "exhausted_live_http": 200,
+      "exhausted_ready_http": 503,
+      "explicit_reopen_tick": 2,
+      "explicit_reopen_wal_lsn": 10,
+      "first_receipt_unchanged": true,
+      "refused_starts": [
+        "wrong_seed",
+        "wrong_tenant",
+        "second_writer"
+      ],
+      "reset_process_counters": true,
+      "verified_recoveries": 1,
+      "worker_sigkills": 2
+    },
+    "restore": {
+      "calls_after_restore": 16,
+      "copy": {
+        "extra_file_refused": true,
+        "nested_copy_refused": true,
+        "occupied_empty_refused": true,
+        "occupied_nonempty_preserved": true,
+        "published": 1,
+        "publishers": 2,
+        "refused": 1,
+        "source_unchanged": true,
+        "wrong_digest_no_copy": true
+      },
+      "digest_required": true,
+      "distinct_tenant_http": 401,
+      "extra_publications": 1,
+      "final_tick": 3,
+      "final_wal_lsn": 15,
+      "live_copy_refused": true,
+      "ordinary_older_open": true,
+      "restored_tick": 2,
+      "stable_prior_receipts": 2,
+      "stale_bytes_preserved": true,
+      "stale_digest_after_progress_refused": true,
+      "stale_restore_refused": true,
+      "wrong_seed_refused": true,
+      "wrong_tenant_refused": true
+    }
+  }
+}

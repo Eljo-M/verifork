@@ -1,0 +1,127 @@
+[
+  {
+    "argv": [
+      "go",
+      "version"
+    ],
+    "cwd": ".",
+    "exit": 0,
+    "label": "go-version",
+    "seconds": 0.003
+  },
+  {
+    "argv": [
+      "g++",
+      "--version"
+    ],
+    "cwd": ".",
+    "exit": 0,
+    "label": "cxx-version",
+    "seconds": 0.007
+  },
+  {
+    "argv": [
+      "make",
+      "-s",
+      "build",
+      "OUT=$WORK/build"
+    ],
+    "cwd": ".",
+    "exit": 0,
+    "label": "build",
+    "seconds": 19.848
+  },
+  {
+    "argv": [
+      "python3",
+      "-I",
+      "-B",
+      "-S",
+      "tests/integration.py",
+      "--run",
+      "--daemon",
+      "$WORK/build/veriforkd",
+      "--worker",
+      "$WORK/build/verifork_worker"
+    ],
+    "cwd": ".",
+    "exit": 0,
+    "label": "process-build",
+    "seconds": 1.846
+  },
+  {
+    "argv": [
+      "make",
+      "-s",
+      "instrumented",
+      "OUT=$WORK/instrumented"
+    ],
+    "cwd": ".",
+    "exit": 0,
+    "label": "instrumented",
+    "seconds": 27.123
+  },
+  {
+    "argv": [
+      "python3",
+      "-I",
+      "-B",
+      "-S",
+      "tests/integration.py",
+      "--run",
+      "--daemon",
+      "$WORK/instrumented/veriforkd",
+      "--worker",
+      "$WORK/instrumented/verifork_worker"
+    ],
+    "cwd": ".",
+    "exit": 0,
+    "label": "process-instrumented",
+    "seconds": 2.257
+  },
+  {
+    "argv": [
+      "go",
+      "vet",
+      "./..."
+    ],
+    "cwd": "controlplane",
+    "exit": 0,
+    "label": "vet",
+    "seconds": 6.84
+  },
+  {
+    "argv": [
+      "go",
+      "test",
+      "-race",
+      "-buildvcs=false",
+      "-json",
+      "-timeout=180s",
+      "-count=1",
+      "./..."
+    ],
+    "cwd": "controlplane",
+    "exit": 0,
+    "label": "race",
+    "seconds": 4.54
+  },
+  {
+    "argv": [
+      "go",
+      "test",
+      "-race",
+      "-buildvcs=false",
+      "-json",
+      "-timeout=180s",
+      "-count=5",
+      "-run",
+      "^TestRestore",
+      "./internal/api"
+    ],
+    "cwd": "controlplane",
+    "exit": 0,
+    "label": "restore-repeat",
+    "seconds": 1.696
+  }
+]

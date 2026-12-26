@@ -1,0 +1,366 @@
+{
+  "race": [
+    {
+      "package": "github.com/Eljo-M/verifork/controlplane/internal/api",
+      "test": "TestApiServerEndpointsAndSecurityHeaders"
+    },
+    {
+      "package": "github.com/Eljo-M/verifork/controlplane/internal/api",
+      "test": "TestBoundedBlockedInspection"
+    },
+    {
+      "package": "github.com/Eljo-M/verifork/controlplane/internal/api",
+      "test": "TestBoundedCanceledAtEntry"
+    },
+    {
+      "package": "github.com/Eljo-M/verifork/controlplane/internal/api",
+      "test": "TestBoundedCanceledLockHandoff"
+    },
+    {
+      "package": "github.com/Eljo-M/verifork/controlplane/internal/api",
+      "test": "TestBoundedCancellationAndLateReply"
+    },
+    {
+      "package": "github.com/Eljo-M/verifork/controlplane/internal/api",
+      "test": "TestBoundedContentionAndAccounting"
+    },
+    {
+      "package": "github.com/Eljo-M/verifork/controlplane/internal/api",
+      "test": "TestBoundedProbeCannotAuthorizeUnverifiedHistory"
+    },
+    {
+      "package": "github.com/Eljo-M/verifork/controlplane/internal/api",
+      "test": "TestBoundedShorterCallerDeadline"
+    },
+    {
+      "package": "github.com/Eljo-M/verifork/controlplane/internal/api",
+      "test": "TestBoundedWriteAndSharedBudget"
+    },
+    {
+      "package": "github.com/Eljo-M/verifork/controlplane/internal/api",
+      "test": "TestOperatorAuthenticatedReadiness"
+    },
+    {
+      "package": "github.com/Eljo-M/verifork/controlplane/internal/api",
+      "test": "TestOperatorConfigurationBeforeEnrollment"
+    },
+    {
+      "package": "github.com/Eljo-M/verifork/controlplane/internal/api",
+      "test": "TestOperatorConfigurationBeforeEnrollment/directory-mode"
+    },
+    {
+      "package": "github.com/Eljo-M/verifork/controlplane/internal/api",
+      "test": "TestOperatorConfigurationBeforeEnrollment/missing-token"
+    },
+    {
+      "package": "github.com/Eljo-M/verifork/controlplane/internal/api",
+      "test": "TestOperatorConfigurationBeforeEnrollment/missing-worker"
+    },
+    {
+      "package": "github.com/Eljo-M/verifork/controlplane/internal/api",
+      "test": "TestOperatorConfigurationBeforeEnrollment/negative-budget"
+    },
+    {
+      "package": "github.com/Eljo-M/verifork/controlplane/internal/api",
+      "test": "TestOperatorConfigurationBeforeEnrollment/open-empty"
+    },
+    {
+      "package": "github.com/Eljo-M/verifork/controlplane/internal/api",
+      "test": "TestOperatorConfigurationBeforeEnrollment/tenant"
+    },
+    {
+      "package": "github.com/Eljo-M/verifork/controlplane/internal/api",
+      "test": "TestOperatorDefaultStandaloneStillAvailable"
+    },
+    {
+      "package": "github.com/Eljo-M/verifork/controlplane/internal/api",
+      "test": "TestOperatorLostHistoryStopsReadiness"
+    },
+    {
+      "package": "github.com/Eljo-M/verifork/controlplane/internal/api",
+      "test": "TestOperatorRestartWithCompetingReadersAndWriters"
+    },
+    {
+      "package": "github.com/Eljo-M/verifork/controlplane/internal/api",
+      "test": "TestRegressionColdRestartContinuesHistory"
+    },
+    {
+      "package": "github.com/Eljo-M/verifork/controlplane/internal/api",
+      "test": "TestRegressionLiveCountersMatchWorker"
+    },
+    {
+      "package": "github.com/Eljo-M/verifork/controlplane/internal/api",
+      "test": "TestRegressionLiveResetPreservesHistory"
+    },
+    {
+      "package": "github.com/Eljo-M/verifork/controlplane/internal/api",
+      "test": "TestRegressionLiveRestartLeavesTickAndHashStable"
+    },
+    {
+      "package": "github.com/Eljo-M/verifork/controlplane/internal/api",
+      "test": "TestRegressionNamedRetryCommitsOnlyOnce"
+    },
+    {
+      "package": "github.com/Eljo-M/verifork/controlplane/internal/api",
+      "test": "TestRestoreRejectsUnresolvedDecision"
+    },
+    {
+      "package": "github.com/Eljo-M/verifork/controlplane/internal/api",
+      "test": "TestRestoreRequiresSelectedWorkflow"
+    },
+    {
+      "package": "github.com/Eljo-M/verifork/controlplane/internal/api",
+      "test": "TestRestoreSelectionBindsAllWorkerFiles"
+    },
+    {
+      "package": "github.com/Eljo-M/verifork/controlplane/internal/api",
+      "test": "TestWriteUserHistory"
+    },
+    {
+      "package": "github.com/Eljo-M/verifork/controlplane/internal/ctl",
+      "test": "TestClientConcurrentOperationsRace"
+    },
+    {
+      "package": "github.com/Eljo-M/verifork/controlplane/internal/ctl",
+      "test": "TestClientErrorHandlingTimeoutAndMalformedJSON"
+    },
+    {
+      "package": "github.com/Eljo-M/verifork/controlplane/internal/ctl",
+      "test": "TestClientHealthStateStepResetAndWiretap"
+    },
+    {
+      "package": "github.com/Eljo-M/verifork/controlplane/internal/ctl",
+      "test": "TestClientInjectFaultAllKindsAndErrors"
+    },
+    {
+      "package": "github.com/Eljo-M/verifork/controlplane/internal/ctl",
+      "test": "TestClientRunSmoke"
+    },
+    {
+      "package": "github.com/Eljo-M/verifork/controlplane/internal/ctl",
+      "test": "TestFormattingHelpers"
+    },
+    {
+      "package": "github.com/Eljo-M/verifork/controlplane/internal/ctl",
+      "test": "TestNewClientValidation"
+    },
+    {
+      "package": "github.com/Eljo-M/verifork/controlplane/internal/ctl",
+      "test": "TestSupervisedClientChecksTargetAndReceipt"
+    },
+    {
+      "package": "github.com/Eljo-M/verifork/controlplane/internal/ctl",
+      "test": "TestSupervisedClientChecksTargetAndReceipt/branch"
+    },
+    {
+      "package": "github.com/Eljo-M/verifork/controlplane/internal/ctl",
+      "test": "TestSupervisedClientChecksTargetAndReceipt/id"
+    },
+    {
+      "package": "github.com/Eljo-M/verifork/controlplane/internal/ctl",
+      "test": "TestSupervisedClientChecksTargetAndReceipt/redirect"
+    },
+    {
+      "package": "github.com/Eljo-M/verifork/controlplane/internal/ctl",
+      "test": "TestSupervisedClientChecksTargetAndReceipt/tenant"
+    },
+    {
+      "package": "github.com/Eljo-M/verifork/controlplane/internal/ctl",
+      "test": "TestSupervisedClientChecksTargetAndReceipt/tick"
+    },
+    {
+      "package": "github.com/Eljo-M/verifork/controlplane/internal/ctl",
+      "test": "TestSupervisedClientChecksTargetAndReceipt/unavailable"
+    },
+    {
+      "package": "github.com/Eljo-M/verifork/controlplane/internal/ipc",
+      "test": "TestFrameConnBatchAndEOF"
+    },
+    {
+      "package": "github.com/Eljo-M/verifork/controlplane/internal/ipc",
+      "test": "TestFrameConnPipelinedConcurrent"
+    },
+    {
+      "package": "github.com/Eljo-M/verifork/controlplane/internal/supervisor",
+      "test": "TestHelperEchoProcess"
+    },
+    {
+      "package": "github.com/Eljo-M/verifork/controlplane/internal/supervisor",
+      "test": "TestWorkerSupervisorLifecycleAndSigkillRespawn"
+    },
+    {
+      "package": "github.com/Eljo-M/verifork/controlplane/internal/wire",
+      "test": "TestByteWriterReaderPrimitivesAndBounds"
+    },
+    {
+      "package": "github.com/Eljo-M/verifork/controlplane/internal/wire",
+      "test": "TestComputeCRC32CKnownVector"
+    },
+    {
+      "package": "github.com/Eljo-M/verifork/controlplane/internal/wire",
+      "test": "TestFrameBitFlipCRCRejection"
+    },
+    {
+      "package": "github.com/Eljo-M/verifork/controlplane/internal/wire",
+      "test": "TestFrameEncodeDecodeRoundTrip"
+    },
+    {
+      "package": "github.com/Eljo-M/verifork/controlplane/internal/wire",
+      "test": "TestFrameMagicVersionAndPayloadCapRejection"
+    },
+    {
+      "package": "github.com/Eljo-M/verifork/controlplane/internal/wire",
+      "test": "TestOpcodeAndStatusNames"
+    },
+    {
+      "package": "github.com/Eljo-M/verifork/controlplane/internal/wire",
+      "test": "TestPayloadRoundTrips"
+    },
+    {
+      "package": "github.com/Eljo-M/verifork/controlplane/internal/wire",
+      "test": "TestPayloadRoundTrips/BatchReq"
+    },
+    {
+      "package": "github.com/Eljo-M/verifork/controlplane/internal/wire",
+      "test": "TestPayloadRoundTrips/BatchResp"
+    },
+    {
+      "package": "github.com/Eljo-M/verifork/controlplane/internal/wire",
+      "test": "TestPayloadRoundTrips/BranchAbortReq"
+    },
+    {
+      "package": "github.com/Eljo-M/verifork/controlplane/internal/wire",
+      "test": "TestPayloadRoundTrips/BranchCommitReq"
+    },
+    {
+      "package": "github.com/Eljo-M/verifork/controlplane/internal/wire",
+      "test": "TestPayloadRoundTrips/BranchForkReq"
+    },
+    {
+      "package": "github.com/Eljo-M/verifork/controlplane/internal/wire",
+      "test": "TestPayloadRoundTrips/BranchForkResp"
+    },
+    {
+      "package": "github.com/Eljo-M/verifork/controlplane/internal/wire",
+      "test": "TestPayloadRoundTrips/CapDelegateReq"
+    },
+    {
+      "package": "github.com/Eljo-M/verifork/controlplane/internal/wire",
+      "test": "TestPayloadRoundTrips/CapDelegateResp"
+    },
+    {
+      "package": "github.com/Eljo-M/verifork/controlplane/internal/wire",
+      "test": "TestPayloadRoundTrips/EffectOpReq"
+    },
+    {
+      "package": "github.com/Eljo-M/verifork/controlplane/internal/wire",
+      "test": "TestPayloadRoundTrips/EffectStageReq"
+    },
+    {
+      "package": "github.com/Eljo-M/verifork/controlplane/internal/wire",
+      "test": "TestPayloadRoundTrips/EffectStageResp"
+    },
+    {
+      "package": "github.com/Eljo-M/verifork/controlplane/internal/wire",
+      "test": "TestPayloadRoundTrips/KvGetReq"
+    },
+    {
+      "package": "github.com/Eljo-M/verifork/controlplane/internal/wire",
+      "test": "TestPayloadRoundTrips/KvGetResp"
+    },
+    {
+      "package": "github.com/Eljo-M/verifork/controlplane/internal/wire",
+      "test": "TestPayloadRoundTrips/KvPutReq"
+    },
+    {
+      "package": "github.com/Eljo-M/verifork/controlplane/internal/wire",
+      "test": "TestPayloadRoundTrips/StatsResp"
+    },
+    {
+      "package": "github.com/Eljo-M/verifork/controlplane/internal/wire",
+      "test": "TestPayloadRoundTrips/StatusHashResp"
+    },
+    {
+      "package": "github.com/Eljo-M/verifork/controlplane/internal/wire",
+      "test": "TestPayloadRoundTrips/VfsReadReq"
+    },
+    {
+      "package": "github.com/Eljo-M/verifork/controlplane/internal/wire",
+      "test": "TestPayloadRoundTrips/VfsReadResp"
+    },
+    {
+      "package": "github.com/Eljo-M/verifork/controlplane/internal/wire",
+      "test": "TestPayloadRoundTrips/VfsWriteReq"
+    },
+    {
+      "package": "github.com/Eljo-M/verifork/controlplane/internal/wire",
+      "test": "TestReadWriteFrameOverPipe"
+    },
+    {
+      "package": "github.com/Eljo-M/verifork/controlplane/internal/wire",
+      "test": "TestTruncatedPayloadsRejected"
+    }
+  ],
+  "repeated": [
+    {
+      "package": "github.com/Eljo-M/verifork/controlplane/internal/api",
+      "test": "TestRestoreRejectsUnresolvedDecision"
+    },
+    {
+      "package": "github.com/Eljo-M/verifork/controlplane/internal/api",
+      "test": "TestRestoreRejectsUnresolvedDecision"
+    },
+    {
+      "package": "github.com/Eljo-M/verifork/controlplane/internal/api",
+      "test": "TestRestoreRejectsUnresolvedDecision"
+    },
+    {
+      "package": "github.com/Eljo-M/verifork/controlplane/internal/api",
+      "test": "TestRestoreRejectsUnresolvedDecision"
+    },
+    {
+      "package": "github.com/Eljo-M/verifork/controlplane/internal/api",
+      "test": "TestRestoreRejectsUnresolvedDecision"
+    },
+    {
+      "package": "github.com/Eljo-M/verifork/controlplane/internal/api",
+      "test": "TestRestoreRequiresSelectedWorkflow"
+    },
+    {
+      "package": "github.com/Eljo-M/verifork/controlplane/internal/api",
+      "test": "TestRestoreRequiresSelectedWorkflow"
+    },
+    {
+      "package": "github.com/Eljo-M/verifork/controlplane/internal/api",
+      "test": "TestRestoreRequiresSelectedWorkflow"
+    },
+    {
+      "package": "github.com/Eljo-M/verifork/controlplane/internal/api",
+      "test": "TestRestoreRequiresSelectedWorkflow"
+    },
+    {
+      "package": "github.com/Eljo-M/verifork/controlplane/internal/api",
+      "test": "TestRestoreRequiresSelectedWorkflow"
+    },
+    {
+      "package": "github.com/Eljo-M/verifork/controlplane/internal/api",
+      "test": "TestRestoreSelectionBindsAllWorkerFiles"
+    },
+    {
+      "package": "github.com/Eljo-M/verifork/controlplane/internal/api",
+      "test": "TestRestoreSelectionBindsAllWorkerFiles"
+    },
+    {
+      "package": "github.com/Eljo-M/verifork/controlplane/internal/api",
+      "test": "TestRestoreSelectionBindsAllWorkerFiles"
+    },
+    {
+      "package": "github.com/Eljo-M/verifork/controlplane/internal/api",
+      "test": "TestRestoreSelectionBindsAllWorkerFiles"
+    },
+    {
+      "package": "github.com/Eljo-M/verifork/controlplane/internal/api",
+      "test": "TestRestoreSelectionBindsAllWorkerFiles"
+    }
+  ]
+}

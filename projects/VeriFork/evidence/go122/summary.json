@@ -1,0 +1,16 @@
+{
+  "commands": 9,
+  "elapsed_seconds": 64.166,
+  "finished_utc": "2026-12-26T04:40:31.402735+00:00",
+  "matching_profiles": true,
+  "platform": "linux",
+  "project": "VeriFork",
+  "restore_repetitions": 15,
+  "subtests": 31,
+  "total_tests": 44,
+  "versions": {
+    "cxx": "g++ (Ubuntu 13.3.0-6ubuntu2~24.04.2) 13.3.0",
+    "go": "go version go1.22.2 linux/amd64",
+    "python": "3.12.3"
+  }
+}

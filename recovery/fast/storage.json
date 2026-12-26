@@ -1,0 +1,109 @@
+{
+  "inputs": "4bdb69c6712322ef3f8918f5b94b283a2b60c7dde96a0e5d7a3a904cff73ecf6",
+  "runs": [
+    {
+      "callers": 8,
+      "limit": 0,
+      "original": "cf5f89fb039272dd004bcc9b28d1cf859baef59fe01e8ff600a6a97577d17de8",
+      "post_limit": {
+        "live": 200,
+        "ready": 503,
+        "state": 503,
+        "write": 503
+      },
+      "prior": {
+        "verifork.supervisor.json": "5de0ff70ef0b24f9a436864565ed6e932498d8c2c6159655628d0335d7169f02",
+        "verifork.wal": "d1e8aeec69dd134b34dbd04a80407b8cab997b775a1ce0338ac302b671116286"
+      },
+      "refusal": 503,
+      "resumed": "3e9d1ecd04772710e7346fd4c5267fe772a41530d8359947e8d8475eda7ae0da",
+      "settled": {
+        "verifork.supervisor.json": "27e5ad013a0308a8e3eeb559ab51131d047f8231e68d9416e9117a9fc8777d9a",
+        "verifork.wal": "21db175f19e20929fc665c98beb48a5ba337a189fc17b1521ff2cf06418aef33"
+      },
+      "stale_temporary_files": 0,
+      "tick": 2,
+      "wal": 10
+    },
+    {
+      "callers": 8,
+      "limit": 1,
+      "original": "cf5f89fb039272dd004bcc9b28d1cf859baef59fe01e8ff600a6a97577d17de8",
+      "post_limit": {
+        "live": 200,
+        "ready": 503,
+        "state": 503,
+        "write": 503
+      },
+      "prior": {
+        "verifork.supervisor.json": "5de0ff70ef0b24f9a436864565ed6e932498d8c2c6159655628d0335d7169f02",
+        "verifork.wal": "d1e8aeec69dd134b34dbd04a80407b8cab997b775a1ce0338ac302b671116286"
+      },
+      "refusal": 503,
+      "resumed": "3e9d1ecd04772710e7346fd4c5267fe772a41530d8359947e8d8475eda7ae0da",
+      "settled": {
+        "verifork.supervisor.json": "27e5ad013a0308a8e3eeb559ab51131d047f8231e68d9416e9117a9fc8777d9a",
+        "verifork.wal": "21db175f19e20929fc665c98beb48a5ba337a189fc17b1521ff2cf06418aef33"
+      },
+      "stale_temporary_files": 0,
+      "tick": 2,
+      "wal": 10
+    },
+    {
+      "callers": 8,
+      "limit": 32,
+      "original": "cf5f89fb039272dd004bcc9b28d1cf859baef59fe01e8ff600a6a97577d17de8",
+      "post_limit": {
+        "live": 200,
+        "ready": 503,
+        "state": 503,
+        "write": 503
+      },
+      "prior": {
+        "verifork.supervisor.json": "5de0ff70ef0b24f9a436864565ed6e932498d8c2c6159655628d0335d7169f02",
+        "verifork.wal": "d1e8aeec69dd134b34dbd04a80407b8cab997b775a1ce0338ac302b671116286"
+      },
+      "refusal": 503,
+      "resumed": "3e9d1ecd04772710e7346fd4c5267fe772a41530d8359947e8d8475eda7ae0da",
+      "settled": {
+        "verifork.supervisor.json": "27e5ad013a0308a8e3eeb559ab51131d047f8231e68d9416e9117a9fc8777d9a",
+        "verifork.wal": "21db175f19e20929fc665c98beb48a5ba337a189fc17b1521ff2cf06418aef33"
+      },
+      "stale_temporary_files": 0,
+      "tick": 2,
+      "wal": 10
+    },
+    {
+      "callers": 8,
+      "limit": 127,
+      "original": "cf5f89fb039272dd004bcc9b28d1cf859baef59fe01e8ff600a6a97577d17de8",
+      "post_limit": {
+        "live": 200,
+        "ready": 503,
+        "state": 503,
+        "write": 503
+      },
+      "prior": {
+        "verifork.supervisor.json": "5de0ff70ef0b24f9a436864565ed6e932498d8c2c6159655628d0335d7169f02",
+        "verifork.wal": "d1e8aeec69dd134b34dbd04a80407b8cab997b775a1ce0338ac302b671116286"
+      },
+      "refusal": 503,
+      "resumed": "3e9d1ecd04772710e7346fd4c5267fe772a41530d8359947e8d8475eda7ae0da",
+      "settled": {
+        "verifork.supervisor.json": "27e5ad013a0308a8e3eeb559ab51131d047f8231e68d9416e9117a9fc8777d9a",
+        "verifork.wal": "21db175f19e20929fc665c98beb48a5ba337a189fc17b1521ff2cf06418aef33"
+      },
+      "stale_temporary_files": 0,
+      "tick": 2,
+      "wal": 10
+    }
+  ],
+  "source": "d0e461bbcb9b147cc8ec247b22b2be3c498fd0dabda457d04c8148dd383ef842",
+  "versions": {
+    "cxx": "g++ (Ubuntu 13.3.0-6ubuntu2~24.04.2) 13.3.0",
+    "filesystem": "ext4",
+    "go": "go version go1.22.2 linux/amd64",
+    "kernel": "6.6.87.2-microsoft-standard-WSL2",
+    "python": "3.12.3"
+  }
+}
